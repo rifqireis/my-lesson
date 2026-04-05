@@ -1,0 +1,1 @@
+How are you, my name's Rifqi, What's your name, i like to going to work. How's your day. introducing my self learning
