@@ -1,0 +1,26 @@
+/* ==========================================
+   MATERI: CSS Dasar
+   ==========================================
+   CSS (Cascading Style Sheets) dipakai untuk mengatur tampilan elemen HTML.
+   Struktur: selector { property: value; }
+*/
+
+h1 {
+    color: red;              /* warna teks */
+    text-align: center;      /* rata tengah */
+    font-family: sans-serif; /* jenis font tanpa serif */
+}
+
+/*
+==========================================
+KESIMPULAN
+==========================================
+- Selector : menentukan elemen HTML mana yang diatur (h1, p, .class, #id, dsb).
+- Property : apa yang diubah (color, font-size, margin, padding, dsb).
+- Value    : nilai dari property tersebut (red, 16px, center, dsb).
+
+Cara pemakaian CSS:
+1. External (terpisah): <link rel="stylesheet" href="style.css">  ← paling rapi
+2. Internal (di <head>): <style> h1 { color: red; } </style>
+3. Inline (di elemen)  : <h1 style="color: red;">Judul</h1>       ← hindari kalau bisa
+*/
